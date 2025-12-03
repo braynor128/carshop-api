@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "AZURE_FUNCTIONS_ENVIRONMENT": "Development",
+    "KEY_VAULT_URI": "https://carshop-api-kv.vault.azure.net",
+    "API_KEY_SECRET_NAME": "ApiKey",
+    "SqlDb": "Server=tcp:sql-cars-prob.database.windows.net,1433;Initial Catalog=db-cars-prod;Encrypt=True;TrustServerCertificate=False;Connection Timeout=30;"
+  }
+}

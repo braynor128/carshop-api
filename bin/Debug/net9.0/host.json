@@ -1,0 +1,17 @@
+{
+    "version": "2.0",
+    "logging": {
+        "logLevel": {
+            "Default": "Information",
+            "Function": "Information",
+            "Host": "Information"
+        },
+        "applicationInsights": {
+            "samplingSettings": {
+                "isEnabled": true,
+                "excludedTypes": "Request;Trace"
+            },
+            "enableLiveMetricsFilters": true
+        }
+    }
+}

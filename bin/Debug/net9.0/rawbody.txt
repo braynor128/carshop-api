@@ -1,0 +1,8 @@
+{
+  "make": "Toyota",
+  "model": "Camry",
+  "color": "Blue",
+  "year": 2020,
+  "vin": "1234567890ABCDEF1",
+  "description": "Sedan, low mileage"
+}
